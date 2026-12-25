@@ -1,8 +1,8 @@
-# Oh My Keymint
+# XRING Keymint
 
-[![Telegram](https://img.shields.io/static/v1?label=Telegram&message=@OhMyKeymint&color=0088cc)](https://t.me/OhMyKeymint)  [![CI Build](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml/badge.svg)](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml)
+[![CI Build](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml/badge.svg)](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml)
 
-Upstream author: [James Clef](https://github.com/qwq233/OhMyKeymint)  
+Upstream author: James Clef  
 Fork maintainer: [Waylan (@YohakuSama)](https://github.com/YohakuSama)
 
 ## What is this?
@@ -41,15 +41,6 @@ touch /data/adb/omk/restart.all
 
 See the [Configuration Guide](docs/CONFIGURATION.md#how-changes-are-loaded) for
 which changes need a component restart or a full device reboot.
-
-## How do I report an upstream issue?
-
-Use an [Issue form](https://github.com/qwq233/OhMyKeymint/issues/new/choose) and
-complete every required field and checkbox. Non-template issues are
-automatically closed. Write issues yourself; do not use an LLM to create them
-or copy LLM-generated descriptions or phrasing. Read the
-[Issue rules](docs/CONTRIBUTING.md#issues) and
-[AI policy](docs/AI-Policy.md#issues-must-be-written-without-llms) first.
 
 ## License
 
