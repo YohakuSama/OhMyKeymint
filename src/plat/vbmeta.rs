@@ -418,12 +418,7 @@ fn current_year_month() -> Result<(i32, u32)> {
     }
 }
 
-fn sync_sysprops_if_needed(vb_key: &ResolvedField, vb_hash: &ResolvedField) -> Result<()> {
-    if vb_key.source.needs_sysprop_write() {
-        let value = hex::encode(vb_key.value);
-        resetprop::direct_write_and_verify_property(VBMETA_KEY_PROP, &value)?;
-    }
-
+fn sync_sysprops_if_needed(vb_hash: &ResolvedField) -> Result<()> {
     if vb_hash.source.needs_sysprop_write() {
         let value = hex::encode(vb_hash.value);
         resetprop::direct_write_and_verify_property(VBMETA_HASH_PROP, &value)?;
