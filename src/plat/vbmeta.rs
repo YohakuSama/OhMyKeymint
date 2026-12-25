@@ -94,7 +94,7 @@ pub fn bootstrap_vbmeta(config_file: &mut ConfigFile) -> Result<ResolvedTrust> {
         log::info!("Pinned random fallback vbmeta trust values in config.toml");
     }
 
-    sync_sysprops_if_needed(&vb_key, &vb_hash)?;
+    sync_sysprops_if_needed(&vb_hash)?;
     if patches.write_security_patch {
         write_security_patch_with_rollback(
             resetprop::direct_write_and_verify_property,
