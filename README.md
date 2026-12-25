@@ -1,8 +1,9 @@
 # Oh My Keymint
 
-[![Telegram](https://img.shields.io/static/v1?label=Telegram&message=@OhMyKeymint&color=0088cc)](https://t.me/OhMyKeymint)  [![CI Build](https://github.com/qwq233/OhMyKeymint/actions/workflows/ci.yml/badge.svg)](https://github.com/qwq233/OhMyKeymint/actions/workflows/ci.yml)
+[![Telegram](https://img.shields.io/static/v1?label=Telegram&message=@OhMyKeymint&color=0088cc)](https://t.me/OhMyKeymint)  [![CI Build](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml/badge.svg)](https://github.com/YohakuSama/OhMyKeymint/actions/workflows/ci.yml)
 
-Custom keystore implementation for Android Keystore Spoofer
+Upstream author: [James Clef](https://github.com/qwq233/OhMyKeymint)  
+Fork maintainer: [Waylan (@YohakuSama)](https://github.com/YohakuSama)
 
 ## What is this?
 
@@ -41,7 +42,7 @@ touch /data/adb/omk/restart.all
 See the [Configuration Guide](docs/CONFIGURATION.md#how-changes-are-loaded) for
 which changes need a component restart or a full device reboot.
 
-## How do i submit issue report?
+## How do I report an upstream issue?
 
 Use an [Issue form](https://github.com/qwq233/OhMyKeymint/issues/new/choose) and
 complete every required field and checkbox. Non-template issues are
